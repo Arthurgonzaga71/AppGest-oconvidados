@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes" name="viewport"/>
+<title>Dashboard | 60 Anos João Gonzaga Neto</title>
+<link rel="manifest" href="manifest.json"/>
+<meta name="theme-color" content="#001f3f"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+<meta name="apple-mobile-web-app-title" content="60 Anos"/>
+<link rel="apple-touch-icon" href="https://lh3.googleusercontent.com/aida-public/AB6AXuDeZ-d4Mh0QrzbpWxvh0Alsf8z4u6uCIa5m4tOAWap3btJoL-WOt3pibGWQallFw2AooWooWV7MlaprEZllP0U6ZShfyylaYjHd6Y8JKP4vTbjTXryxF06triAhcfz2kmDa9NhVYlorMEUBHSQ1ffVOiR5040CmiEgua1HbKh6f6_Q1SZMNXSA0CoBJbjbLACcSUby2kXyb7Q7o5R0uNce5JwF9ZNHznmOROeARMxbLVIN_7PBEZNgJd3ojC_1DN-MhQRGLMIIzeQ"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#e9c176",
+                    "on-tertiary-container": "#a3813d",
+                    "on-primary-fixed": "#001c3a",
+                    "primary": "#000613",
+                    "background": "#fafaeb",
+                    "secondary-fixed-dim": "#e3c466",
+                    "surface-bright": "#fafaeb",
+                    "error": "#ba1a1a",
+                    "on-surface": "#1b1c14",
+                    "surface-variant": "#e3e3d5",
+                    "outline-variant": "#c4c6cf",
+                    "on-tertiary": "#ffffff",
+                    "surface-tint": "#476083",
+                    "surface": "#fafaeb",
+                    "secondary-fixed": "#ffe085",
+                    "on-tertiary-fixed": "#261900",
+                    "error-container": "#ffdad6",
+                    "primary-container": "#001f3f",
+                    "outline": "#74777f",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface-variant": "#43474e",
+                    "on-primary-container": "#6f88ad",
+                    "secondary": "#735c00",
+                    "primary-fixed": "#d4e3ff",
+                    "surface-container-low": "#f4f5e6",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed": "#ffdea5",
+                    "on-background": "#1b1c14",
+                    "primary-fixed-dim": "#afc8f0",
+                    "surface-dim": "#dbdbcd",
+                    "inverse-on-surface": "#f2f2e3",
+                    "surface-container-high": "#e9e9da",
+                    "on-error": "#ffffff",
+                    "inverse-primary": "#afc8f0",
+                    "on-primary-fixed-variant": "#2f486a",
+                    "on-secondary-fixed": "#231b00",
+                    "on-secondary-container": "#776005",
+                    "surface-container-highest": "#e3e3d5",
+                    "on-primary": "#ffffff",
+                    "secondary-container": "#fddd7c",
+                    "on-tertiary-fixed-variant": "#5d4201",
+                    "surface-container": "#efefe0",
+                    "on-error-container": "#93000a",
+                    "tertiary-container": "#2a1c00",
+                    "inverse-surface": "#2f3128",
+                    "tertiary": "#090500",
+                    "on-secondary-fixed-variant": "#574500"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "margin-desktop": "64px",
+                    "container-max": "1200px",
+                    "unit": "8px",
+                    "gutter": "24px",
+                    "section-gap": "120px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Playfair Display"],
+                    "body-lg": ["Montserrat"],
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "label-lg": ["Montserrat"],
+                    "body-md": ["Montserrat"],
+                    "display-lg": ["Playfair Display"],
+                    "headline-sm": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"],
+                    "label-sm": ["Montserrat"]
+            },
+            "fontSize": {
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-lg": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        * {
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        body {
+            background-color: #fafaeb;
+            font-family: 'Montserrat', sans-serif;
+            color: #1b1c14;
+        }
+        
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        .glass-header {
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+        }
+        
+        .toast {
+            visibility: hidden;
+            min-width: 280px;
+            background-color: #001f3f;
+            color: #ffffff;
+            text-align: center;
+            border-radius: 0.5rem;
+            padding: 14px 18px;
+            position: fixed;
+            z-index: 1000;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-family: Montserrat;
+            font-size: 13px;
+            font-weight: 600;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+        
+        .toast.show {
+            visibility: visible;
+            animation: fadeInOut 3s ease-in-out;
+        }
+        
+        .toast.error { background-color: #ba1a1a; }
+        
+        @keyframes fadeInOut {
+            0% { opacity: 0; bottom: 0; }
+            15% { opacity: 1; bottom: 30px; }
+            85% { opacity: 1; bottom: 30px; }
+            100% { opacity: 0; bottom: 0; }
+        }
+        
+        .loading-spinner {
+            display: inline-block;
+            width: 18px;
+            height: 18px;
+            border: 2px solid #ffffff;
+            border-radius: 50%;
+            border-top-color: transparent;
+            animation: spin 0.6s linear infinite;
+        }
+        
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        
+        @media (max-width: 640px) {
+            .toast {
+                min-width: 90%;
+                font-size: 12px;
+                padding: 12px 16px;
+            }
+            .pt-8 {
+                padding-top: 16px !important;
+            }
+            .pb-32 {
+                padding-bottom: 80px !important;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .text-display-lg {
+                font-size: 28px !important;
+                line-height: 1.2 !important;
+            }
+            .font-display-lg {
+                font-size: 28px !important;
+            }
+            .p-8 {
+                padding: 16px !important;
+            }
+            .grid-cols-1.md\\:grid-cols-4 {
+                gap: 12px !important;
+            }
+            button .material-symbols-outlined {
+                font-size: 18px !important;
+            }
+        }
+        
+        .stats-card {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        
+        .stats-card:active {
+            transform: scale(0.98);
+        }
+        
+        .overflow-x-auto {
+            -webkit-overflow-scrolling: touch;
+        }
+        
+        button, 
+        [onclick] {
+            cursor: pointer;
+            touch-action: manipulation;
+        }
+    </style>
+</head>
+<body class="min-h-screen selection:bg-secondary-container selection:text-on-secondary-container">
+
+<div id="toast" class="toast"></div>
+
+<header class="sticky top-0 z-50 w-full bg-surface/80 glass-header border-b border-outline-variant/30 shadow-sm">
+<div class="flex items-center justify-between px-4 md:px-8 h-16 w-full max-w-6xl mx-auto">
+    <div class="flex items-center gap-3 md:gap-4">
+        <img alt="Logo 60 Anos" class="h-8 md:h-10 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeZ-d4Mh0QrzbpWxvh0Alsf8z4u6uCIa5m4tOAWap3btJoL-WOt3pibGWQallFw2AooWooWV7MlaprEZllP0U6ZShfyylaYjHd6Y8JKP4vTbjTXryxF06triAhcfz2kmDa9NhVYlorMEUBHSQ1ffVOiR5040CmiEgua1HbKh6f6_Q1SZMNXSA0CoBJbjbLACcSUby2kXyb7Q7o5R0uNce5JwF9ZNHznmOROeARMxbLVIN_7PBEZNgJd3ojC_1DN-MhQRGLMIIzeQ"/>
+        <h1 class="font-headline-sm text-headline-sm text-primary italic text-base md:text-2xl hidden sm:block">60 Anos João Gonzaga Neto</h1>
+    </div>
+    
+    <nav class="hidden md:flex items-center gap-6 lg:gap-8">
+        <a class="font-label-lg text-label-lg text-secondary border-b-2 border-secondary" href="dashboard.html">Dashboard</a>
+        <a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors" href="lista.html">Convidados</a>
+        <button onclick="logout()" class="font-label-lg text-label-lg text-error hover:text-error/80">Sair</button>
+    </nav>
+    
+    <button class="md:hidden flex flex-col items-center justify-center w-10 h-10 rounded-lg hover:bg-white/10 transition-colors" onclick="toggleMobileMenu()">
+        <span class="material-symbols-outlined text-2xl text-primary">menu</span>
+    </button>
+    
+    <div class="hidden md:flex items-center gap-3 md:gap-4">
+        <div class="w-7 h-7 md:w-8 md:h-8 rounded-full bg-secondary-container overflow-hidden border border-secondary/20 shadow-sm">
+            <img alt="Admin" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARIkv0o9gPWzP2JnwUEq0duFDYbdL6K57wrvouZ9WH2uN2ZeNDHJkIpoKAW_yyuMx9O7CCFV86NJpLOef3cht9kVlB6aWbiOkDFVAhxeGMahXHSs2JefRksDJAr_NIWlGH6DoLvUHyc0O8EAcJpDLRDKg754eGUwN0X0h6SoAAOatx64aaq4fVd_-NAeX82D6rbZh6t2Sfx6sX6TH2mHb32gfxZddBHhbj4aRSyBeGkY74WnP5yodk4zbbe2JOs0xIsEHVqM7VUg"/>
+        </div>
+    </div>
+</div>
+
+<div id="mobileMenu" class="hidden md:hidden fixed top-16 left-0 right-0 bg-surface/95 glass-header border-b border-outline-variant/30 shadow-lg z-40">
+    <nav class="flex flex-col py-4">
+        <a href="dashboard.html" class="px-6 py-4 text-base font-semibold text-secondary bg-secondary-container/10 transition-colors flex items-center gap-3">
+            <span class="material-symbols-outlined">dashboard</span>
+            Dashboard
+        </a>
+        <a href="lista.html" class="px-6 py-4 text-base font-semibold text-primary hover:bg-secondary-container/20 transition-colors flex items-center gap-3">
+            <span class="material-symbols-outlined">group</span>
+            Convidados
+        </a>
+        <button onclick="logout()" class="px-6 py-4 text-base font-semibold text-error hover:bg-error-container/20 transition-colors flex items-center gap-3 w-full text-left">
+            <span class="material-symbols-outlined">logout</span>
+            Sair
+        </button>
+    </nav>
+</div>
+</header>
+
+<main class="max-w-6xl mx-auto px-4 md:px-8 pt-4 md:pt-8 pb-24 md:pb-32">
+<section class="mb-8 md:mb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-3 md:gap-4 mb-6 md:mb-8">
+<div>
+<h2 class="text-2xl md:text-4xl font-bold text-primary">Visão Geral</h2>
+<p class="text-sm md:text-base text-gray-600 max-w-lg mt-1 md:mt-2">Gerencie os convidados para a celebração de 60 anos.</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-xs md:text-sm font-semibold text-secondary uppercase tracking-wide">DADOS REAIS</span>
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span>
+</span>
+</div>
+</div>
+
+<div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-6" id="statsContainer">
+<div class="bg-white p-4 md:p-8 rounded-xl shadow-sm border-t-2 border-primary stats-card">
+<div class="flex justify-between items-start mb-2 md:mb-4">
+<span class="material-symbols-outlined text-primary text-2xl md:text-3xl">groups</span>
+</div>
+<div class="text-2xl md:text-5xl font-bold text-primary tracking-tighter" id="totalConvidados">0</div>
+<p class="text-[10px] md:text-xs font-semibold text-gray-500 uppercase mt-1 md:mt-2">Total de Convidados</p>
+</div>
+
+<div class="bg-white p-4 md:p-8 rounded-xl shadow-sm border-t-2 border-secondary stats-card">
+<div class="flex justify-between items-start mb-2 md:mb-4">
+<span class="material-symbols-outlined text-secondary text-2xl md:text-3xl" style="font-variation-settings: 'FILL' 1;">how_to_reg</span>
+</div>
+<div class="text-2xl md:text-5xl font-bold text-secondary tracking-tighter" id="confirmados">0</div>
+<p class="text-[10px] md:text-xs font-semibold text-gray-500 uppercase mt-1 md:mt-2">Confirmados</p>
+</div>
+
+<div class="bg-white p-4 md:p-8 rounded-xl shadow-sm border-t-2 border-gray-300 stats-card">
+<div class="flex justify-between items-start mb-2 md:mb-4">
+<span class="material-symbols-outlined text-gray-500 text-2xl md:text-3xl">pending_actions</span>
+</div>
+<div class="text-2xl md:text-5xl font-bold text-primary-container tracking-tighter" id="pendentes">0</div>
+<p class="text-[10px] md:text-xs font-semibold text-gray-500 uppercase mt-1 md:mt-2">Pendentes</p>
+</div>
+
+<div class="bg-white p-4 md:p-8 rounded-xl shadow-sm border-t-2 border-primary-container stats-card">
+<div class="flex justify-between items-start mb-2 md:mb-4">
+<span class="material-symbols-outlined text-primary-container text-2xl md:text-3xl">diversity_3</span>
+</div>
+<div class="text-2xl md:text-5xl font-bold text-primary tracking-tighter" id="totalPessoas">0</div>
+<p class="text-[10px] md:text-xs font-semibold text-gray-500 uppercase mt-1 md:mt-2">Total de Pessoas</p>
+</div>
+</div>
+</section>
+
+<section class="mb-8 md:mb-section-gap">
+<h3 class="text-lg md:text-xl font-bold text-primary mb-4 md:mb-6 flex items-center gap-2 md:gap-3">
+<span class="w-6 md:w-8 h-px bg-secondary"></span> Últimos Convidados
+</h3>
+<div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse min-w-[500px]">
+<thead class="bg-gray-50">
+<th class="px-4 md:px-6 py-3 md:py-4 font-semibold text-xs md:text-sm text-gray-500 uppercase tracking-wider">Nome</th>
+<th class="px-4 md:px-6 py-3 md:py-4 font-semibold text-xs md:text-sm text-gray-500 uppercase tracking-wider">Telefone</th>
+<th class="px-4 md:px-6 py-3 md:py-4 font-semibold text-xs md:text-sm text-gray-500 uppercase tracking-wider">Status</th>
+<th class="px-4 md:px-6 py-3 md:py-4 font-semibold text-xs md:text-sm text-gray-500 uppercase tracking-wider">Data</th>
+</thead>
+<tbody class="divide-y divide-gray-100" id="ultimosConvidados">
+<td colspan="4" class="px-4 md:px-6 py-6 md:py-8 text-center text-gray-400 text-sm md:text-base">Carregando...</td>
+</tbody>
+</div>
+<div class="p-3 md:p-4 border-t border-gray-100 flex justify-center">
+<a href="lista.html" class="text-xs md:text-sm font-semibold text-secondary uppercase hover:underline">Ver Todos os Convidados</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="w-full py-8 md:py-12 bg-white border-t border-gray-100">
+<div class="flex flex-col md:flex-row items-center justify-between px-4 md:px-8 max-w-6xl mx-auto gap-4 md:gap-8">
+<div class="text-center md:text-left">
+<div class="text-base md:text-xl font-bold text-primary italic mb-1">João Gonzaga Neto - 60 Anos</div>
+<p class="text-xs md:text-sm text-gray-400">© 2024 Todos os direitos reservados.</p>
+</div>
+</div>
+</footer>
+
+<script>
+    const APP_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzLYmQXhkKh5L3Ygg7zQENFw62lQvek2plGZKRIqH3XrzMAI8FxmztPI8gnUtNAZ3XxOQ/exec';
+    
+    function showToast(message, type = 'success') {
+        const toast = document.getElementById('toast');
+        toast.textContent = message;
+        toast.className = `toast ${type} show`;
+        setTimeout(() => { toast.className = 'toast'; }, 3000);
+    }
+    
+    function getToken() {
+        return sessionStorage.getItem('admin_token') || localStorage.getItem('admin_token');
+    }
+    
+    function verificarAutenticacao() {
+        const token = getToken();
+        if (!token) {
+            window.location.href = 'login.html';
+            return false;
+        }
+        return true;
+    }
+    
+    function toggleMobileMenu() {
+        const menu = document.getElementById('mobileMenu');
+        if (menu.classList.contains('hidden')) {
+            menu.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        } else {
+            menu.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+    }
+    
+    document.addEventListener('click', function(event) {
+        const menu = document.getElementById('mobileMenu');
+        const menuButton = event.target.closest('button');
+        const isMenuButton = menuButton && menuButton.onclick && menuButton.onclick.toString().includes('toggleMobileMenu');
+        
+        if (menu && !menu.classList.contains('hidden') && !isMenuButton && !event.target.closest('#mobileMenu')) {
+            menu.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+    });
+    
+    window.addEventListener('resize', function() {
+        const menu = document.getElementById('mobileMenu');
+        if (window.innerWidth >= 768 && menu && !menu.classList.contains('hidden')) {
+            menu.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+    });
+    
+    async function carregarEstatisticas() {
+        const token = getToken();
+        if (!token) return;
+        
+        try {
+            const response = await fetch(`${APP_SCRIPT_URL}?acao=estatisticas&token=${encodeURIComponent(token)}`);
+            const data = await response.json();
+            
+            if (data.success) {
+                document.getElementById('totalConvidados').innerText = data.total || 0;
+                document.getElementById('confirmados').innerText = data.confirmados || 0;
+                document.getElementById('pendentes').innerText = data.pendentes || 0;
+                document.getElementById('totalPessoas').innerText = data.totalPessoas || 0;
+            } else if (data.error === 'Não autorizado') {
+                window.location.href = 'login.html';
+            }
+        } catch (error) {
+            console.error('Erro:', error);
+            showToast('Erro ao carregar estatísticas', 'error');
+        }
+    }
+    
+    async function carregarUltimosConvidados() {
+        const token = getToken();
+        if (!token) return;
+        
+        try {
+            const response = await fetch(`${APP_SCRIPT_URL}?acao=listar&token=${encodeURIComponent(token)}`);
+            const data = await response.json();
+            
+            const tbody = document.getElementById('ultimosConvidados');
+            
+            if (data.success && data.convidados && data.convidados.length > 0) {
+                const ultimos = data.convidados.slice(0, 5);
+                tbody.innerHTML = ultimos.map(convidado => `
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-4 md:px-6 py-3 md:py-5 font-semibold text-primary text-sm break-words">${escapeHtml(convidado.nome)}</td>
+                        <td class="px-4 md:px-6 py-3 md:py-5 text-gray-600 text-sm">${escapeHtml(convidado.telefone || 'Não informado')}</td>
+                        <td class="px-4 md:px-6 py-3 md:py-5">
+                            <span class="px-2 py-1 md:px-3 bg-secondary-container/30 text-secondary text-[10px] md:text-xs font-bold rounded-full uppercase">${convidado.status || 'Confirmado'}</span>
+                        </td>
+                        <td class="px-4 md:px-6 py-3 md:py-5 text-gray-500 text-sm">${new Date(convidado.data_hora).toLocaleDateString('pt-BR')}</td>
+                    </tr>
+                `).join('');
+            } else {
+                tbody.innerHTML = '<tr><td colspan="4" class="px-4 md:px-6 py-6 md:py-8 text-center text-gray-400 text-sm">Nenhum convidado encontrado</td></tr>';
+            }
+        } catch (error) {
+            console.error('Erro:', error);
+            showToast('Erro ao carregar convidados', 'error');
+        }
+    }
+    
+    function escapeHtml(text) {
+        if (!text) return '';
+        const div = document.createElement('div');
+        div.textContent = text;
+        return div.innerHTML;
+    }
+    
+    function logout() {
+        sessionStorage.removeItem('admin_token');
+        localStorage.removeItem('admin_token');
+        localStorage.removeItem('admin_token_expiracao');
+        localStorage.removeItem('admin_email');
+        localStorage.removeItem('admin_nome');
+        window.location.href = 'login.html';
+    }
+    
+    window.addEventListener('DOMContentLoaded', () => {
+        if (!verificarAutenticacao()) return;
+        carregarEstatisticas();
+        carregarUltimosConvidados();
+    });
+    
+    // Registrar Service Worker
+    if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+            navigator.serviceWorker.register('/sw.js')
+                .then(reg => console.log('✅ SW registrado:', reg))
+                .catch(err => console.log('❌ Erro SW:', err));
+        });
+    }
+</script>
+</body>
+</html>

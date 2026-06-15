@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes" name="viewport"/>
+<title>Login - 60 Anos João Gonzaga Neto</title>
+<link rel="manifest" href="manifest.json"/>
+<meta name="theme-color" content="#001f3f"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+<meta name="apple-mobile-web-app-title" content="60 Anos"/>
+<link rel="apple-touch-icon" href="https://lh3.googleusercontent.com/aida-public/AB6AXuDeZ-d4Mh0QrzbpWxvh0Alsf8z4u6uCIa5m4tOAWap3btJoL-WOt3pibGWQallFw2AooWooWV7MlaprEZllP0U6ZShfyylaYjHd6Y8JKP4vTbjTXryxF06triAhcfz2kmDa9NhVYlorMEUBHSQ1ffVOiR5040CmiEgua1HbKh6f6_Q1SZMNXSA0CoBJbjbLACcSUby2kXyb7Q7o5R0uNce5JwF9ZNHznmOROeARMxbLVIN_7PBEZNgJd3ojC_1DN-MhQRGLMIIzeQ"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#e9c176",
+                    "on-tertiary-container": "#a3813d",
+                    "on-primary-fixed": "#001c3a",
+                    "primary": "#000613",
+                    "background": "#fafaeb",
+                    "secondary-fixed-dim": "#e3c466",
+                    "surface-bright": "#fafaeb",
+                    "error": "#ba1a1a",
+                    "on-surface": "#1b1c14",
+                    "surface-variant": "#e3e3d5",
+                    "outline-variant": "#c4c6cf",
+                    "on-tertiary": "#ffffff",
+                    "surface-tint": "#476083",
+                    "surface": "#fafaeb",
+                    "secondary-fixed": "#ffe085",
+                    "on-tertiary-fixed": "#261900",
+                    "error-container": "#ffdad6",
+                    "primary-container": "#001f3f",
+                    "outline": "#74777f",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface-variant": "#43474e",
+                    "on-primary-container": "#6f88ad",
+                    "secondary": "#735c00",
+                    "primary-fixed": "#d4e3ff",
+                    "surface-container-low": "#f4f5e6",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed": "#ffdea5",
+                    "on-background": "#1b1c14",
+                    "primary-fixed-dim": "#afc8f0",
+                    "surface-dim": "#dbdbcd",
+                    "inverse-on-surface": "#f2f2e3",
+                    "surface-container-high": "#e9e9da",
+                    "on-error": "#ffffff",
+                    "inverse-primary": "#afc8f0",
+                    "on-primary-fixed-variant": "#2f486a",
+                    "on-secondary-fixed": "#231b00",
+                    "on-secondary-container": "#776005",
+                    "surface-container-highest": "#e3e3d5",
+                    "on-primary": "#ffffff",
+                    "secondary-container": "#fddd7c",
+                    "on-tertiary-fixed-variant": "#5d4201",
+                    "surface-container": "#efefe0",
+                    "on-error-container": "#93000a",
+                    "tertiary-container": "#2a1c00",
+                    "inverse-surface": "#2f3128",
+                    "tertiary": "#090500",
+                    "on-secondary-fixed-variant": "#574500"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "margin-desktop": "64px",
+                    "container-max": "1200px",
+                    "unit": "8px",
+                    "gutter": "24px",
+                    "section-gap": "120px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Playfair Display"],
+                    "body-lg": ["Montserrat"],
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "label-lg": ["Montserrat"],
+                    "body-md": ["Montserrat"],
+                    "display-lg": ["Playfair Display"],
+                    "headline-sm": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"],
+                    "label-sm": ["Montserrat"]
+            },
+            "fontSize": {
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-lg": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        * {
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        body {
+            background-color: #000613;
+            color: #fafaeb;
+            overflow-x: hidden;
+        }
+        
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(115, 92, 0, 0.2);
+            box-shadow: 0 20px 40px rgba(0, 31, 63, 0.15);
+        }
+        
+        .hairline-decor {
+            position: relative;
+        }
+        
+        .hairline-decor::after {
+            content: '♦';
+            position: absolute;
+            bottom: -6px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: #735c00;
+            font-size: 8px;
+        }
+        
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #000613;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: #735c00;
+            border-radius: 10px;
+        }
+        
+        .toast {
+            visibility: hidden;
+            min-width: 280px;
+            background-color: #001f3f;
+            color: #ffffff;
+            text-align: center;
+            border-radius: 0.5rem;
+            padding: 14px 18px;
+            position: fixed;
+            z-index: 1000;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-family: Montserrat;
+            font-size: 13px;
+            font-weight: 600;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            backdrop-filter: blur(10px);
+        }
+        
+        .toast.show {
+            visibility: visible;
+            animation: fadeInOut 3s ease-in-out;
+        }
+        
+        .toast.error {
+            background-color: #ba1a1a;
+        }
+        
+        .toast.success {
+            background-color: #001f3f;
+        }
+        
+        @keyframes fadeInOut {
+            0% { opacity: 0; bottom: 0; }
+            15% { opacity: 1; bottom: 30px; }
+            85% { opacity: 1; bottom: 30px; }
+            100% { opacity: 0; bottom: 0; }
+        }
+        
+        .loading-spinner {
+            display: inline-block;
+            width: 18px;
+            height: 18px;
+            border: 2px solid #ffffff;
+            border-radius: 50%;
+            border-top-color: transparent;
+            animation: spin 0.6s linear infinite;
+            margin-right: 8px;
+        }
+        
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        
+        button:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+        }
+        
+        @media (max-width: 640px) {
+            .glass-panel {
+                padding: 24px !important;
+                margin: 16px;
+            }
+            .glass-panel h1 {
+                font-size: 20px !important;
+            }
+            .glass-panel p {
+                font-size: 12px !important;
+            }
+            .toast {
+                min-width: 90%;
+                font-size: 12px;
+                padding: 12px 16px;
+            }
+            .hairline-decor::after {
+                font-size: 6px;
+                bottom: -4px;
+            }
+            .loading-spinner {
+                width: 16px;
+                height: 16px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .glass-panel {
+                padding: 20px !important;
+            }
+            .glass-panel button {
+                font-size: 13px !important;
+                padding: 14px !important;
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col font-body-md bg-primary">
+
+<div id="toast" class="toast"></div>
+
+<div class="fixed inset-0 opacity-20 pointer-events-none">
+<div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] rounded-full bg-secondary-container blur-[120px]"></div>
+<div class="absolute bottom-[-10%] right-[-10%] w-[30%] h-[30%] rounded-full bg-primary-container blur-[100px]"></div>
+</div>
+
+<main class="flex-grow flex items-center justify-center px-4 md:px-8 relative z-10 py-8 md:py-12">
+<div class="w-full max-w-md flex flex-col items-center">
+<div class="mb-8 md:mb-12 text-center transition-all duration-1000">
+<img alt="Logo 60 Anos" class="h-20 md:h-32 mb-3 md:mb-4 mx-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeZ-d4Mh0QrzbpWxvh0Alsf8z4u6uCIa5m4tOAWap3btJoL-WOt3pibGWQallFw2AooWooWV7MlaprEZllP0U6ZShfyylaYjHd6Y8JKP4vTbjTXryxF06triAhcfz2kmDa9NhVYlorMEUBHSQ1ffVOiR5040CmiEgua1HbKh6f6_Q1SZMNXSA0CoBJbjbLACcSUby2kXyb7Q7o5R0uNce5JwF9ZNHznmOROeARMxbLVIN_7PBEZNgJd3ojC_1DN-MhQRGLMIIzeQ"/>
+<div class="h-px w-16 md:w-24 bg-secondary mx-auto hairline-decor opacity-60"></div>
+</div>
+
+<div class="glass-panel w-full rounded-xl p-6 md:p-12 transition-all duration-500 hover:shadow-2xl">
+<h1 class="font-headline-sm text-headline-sm text-primary mb-2 text-center">Acesso Administrativo</h1>
+<p class="font-body-md text-on-surface-variant/70 text-center mb-6 md:mb-10 text-sm italic">Gestão de Convidados - 60º Aniversário</p>
+
+<form id="loginForm">
+<div class="relative group mb-6 md:mb-8">
+<label class="absolute -top-5 left-0 font-label-lg text-label-lg text-primary uppercase" for="username">E-mail</label>
+<div class="flex items-center border-b border-outline-variant group-hover:border-secondary transition-colors duration-300">
+<span class="material-symbols-outlined text-outline pr-3 text-xl">person</span>
+<input class="bg-transparent w-full py-2 md:py-3 font-body-md text-primary placeholder:text-outline-variant/60 focus:outline-none focus:ring-0 border-none text-base" id="username" name="username" placeholder="admin@joaogonzaga.com" type="text" required/>
+</div>
+</div>
+
+<div class="relative group mb-6 md:mb-8">
+<label class="absolute -top-5 left-0 font-label-lg text-label-lg text-primary uppercase" for="password">Senha</label>
+<div class="flex items-center border-b border-outline-variant group-hover:border-secondary transition-colors duration-300">
+<span class="material-symbols-outlined text-outline pr-3 text-xl">lock</span>
+<input class="bg-transparent w-full py-2 md:py-3 font-body-md text-primary placeholder:text-outline-variant/60 focus:outline-none focus:ring-0 border-none text-base" id="password" name="password" placeholder="••••••••" type="password" required/>
+</div>
+</div>
+
+<div class="flex items-center justify-between pt-1 mb-6 md:mb-8">
+<label class="flex items-center space-x-2 cursor-pointer">
+<input class="w-3.5 h-3.5 md:w-4 md:h-4 text-secondary border-outline-variant rounded focus:ring-secondary" type="checkbox" id="remember"/>
+<span class="font-label-sm text-label-sm text-on-surface-variant text-xs md:text-sm">Lembrar acesso</span>
+</label>
+<a class="font-label-sm text-label-sm text-secondary hover:underline transition-all text-xs md:text-sm" href="#">Esqueceu a senha?</a>
+</div>
+
+<button class="w-full bg-primary text-white py-3 md:py-5 rounded-lg font-label-lg text-label-lg uppercase tracking-widest transition-all duration-300 hover:bg-secondary hover:translate-y-[-2px] hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 md:gap-3 text-sm md:text-base" type="submit" id="loginBtn">
+<span>Acessar Painel</span>
+<span class="material-symbols-outlined text-sm md:text-base">arrow_forward</span>
+</button>
+</form>
+</div>
+
+<div class="mt-6 md:mt-8 flex gap-4 md:gap-6 text-on-surface-variant/60 font-label-sm text-label-sm text-xs md:text-sm">
+<a class="hover:text-secondary-fixed-dim transition-colors" href="#">Suporte Técnico</a>
+<span class="opacity-20">•</span>
+<a class="hover:text-secondary-fixed-dim transition-colors" href="#">Termos de Uso</a>
+</div>
+</div>
+</main>
+
+<footer class="w-full py-6 md:py-8 text-center px-4 md:px-8">
+<div class="h-px w-full max-w-xs bg-outline-variant/10 mx-auto mb-4 md:mb-6"></div>
+<p class="font-label-sm text-label-sm text-on-surface-variant/40 tracking-wider text-xs md:text-sm">
+            © 2024 João Gonzaga Neto - 60 Anos. Todos os direitos reservados.
+        </p>
+</footer>
+
+<script>
+    const APP_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzLYmQXhkKh5L3Ygg7zQENFw62lQvek2plGZKRIqH3XrzMAI8FxmztPI8gnUtNAZ3XxOQ/exec';
+    
+    function showToast(message, type = 'success') {
+        const toast = document.getElementById('toast');
+        toast.textContent = message;
+        toast.className = `toast ${type} show`;
+        setTimeout(() => {
+            toast.className = 'toast';
+        }, 3000);
+    }
+    
+    async function fazerLogin(email, senha) {
+        try {
+            const url = `${APP_SCRIPT_URL}?acao=login&email=${encodeURIComponent(email)}&senha=${encodeURIComponent(senha)}`;
+            const response = await fetch(url, { method: 'GET' });
+            return await response.json();
+        } catch (error) {
+            console.error('Erro no login:', error);
+            return { success: false, error: error.message };
+        }
+    }
+    
+    function verificarTokenSalvo() {
+        const tokenSalvo = localStorage.getItem('admin_token');
+        const tokenExpiracao = localStorage.getItem('admin_token_expiracao');
+        
+        if (tokenSalvo && tokenExpiracao) {
+            const agora = new Date().getTime();
+            if (agora < parseInt(tokenExpiracao)) {
+                window.location.href = 'dashboard.html';
+                return true;
+            } else {
+                localStorage.removeItem('admin_token');
+                localStorage.removeItem('admin_token_expiracao');
+                localStorage.removeItem('admin_email');
+                localStorage.removeItem('admin_nome');
+            }
+        }
+        return false;
+    }
+    
+    document.getElementById('loginForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        
+        const email = document.getElementById('username').value.trim();
+        const senha = document.getElementById('password').value;
+        const remember = document.getElementById('remember').checked;
+        
+        if (!email || !senha) {
+            showToast('Por favor, preencha email e senha.', 'error');
+            return;
+        }
+        
+        const loginBtn = document.getElementById('loginBtn');
+        const originalText = loginBtn.innerHTML;
+        loginBtn.innerHTML = '<span class="loading-spinner"></span> Autenticando...';
+        loginBtn.disabled = true;
+        
+        const resultado = await fazerLogin(email, senha);
+        
+        if (resultado.success) {
+            showToast('Login realizado com sucesso! Redirecionando...', 'success');
+            
+            if (remember && resultado.token) {
+                localStorage.setItem('admin_token', resultado.token);
+                localStorage.setItem('admin_token_expiracao', resultado.expiracao);
+                localStorage.setItem('admin_email', email);
+                localStorage.setItem('admin_nome', resultado.nome || email);
+            }
+            
+            sessionStorage.setItem('admin_token', resultado.token);
+            
+            setTimeout(() => {
+                window.location.href = 'dashboard.html';
+            }, 1500);
+        } else {
+            showToast(resultado.error || 'Email ou senha incorretos.', 'error');
+            loginBtn.innerHTML = originalText;
+            loginBtn.disabled = false;
+            document.getElementById('password').value = '';
+            document.getElementById('password').focus();
+        }
+    });
+    
+    document.querySelectorAll('input').forEach(input => {
+        input.addEventListener('focus', () => {
+            input.parentElement.classList.add('border-secondary');
+            input.parentElement.classList.add('border-b-2');
+            const label = input.parentElement.parentElement.querySelector('label');
+            if (label) label.classList.add('text-secondary');
+        });
+        input.addEventListener('blur', () => {
+            if (!input.value) {
+                input.parentElement.classList.remove('border-secondary');
+                input.parentElement.classList.remove('border-b-2');
+                const label = input.parentElement.parentElement.querySelector('label');
+                if (label) label.classList.remove('text-secondary');
+            }
+        });
+    });
+    
+    window.addEventListener('DOMContentLoaded', () => {
+        verificarTokenSalvo();
+        
+        const emailSalvo = localStorage.getItem('admin_email');
+        if (emailSalvo) {
+            document.getElementById('username').value = emailSalvo;
+            document.getElementById('remember').checked = true;
+        }
+        
+        const panel = document.querySelector('.glass-panel');
+        if (panel) {
+            panel.style.opacity = '0';
+            panel.style.transform = 'translateY(20px)';
+            setTimeout(() => {
+                panel.style.transition = 'all 1s ease-out';
+                panel.style.opacity = '1';
+                panel.style.transform = 'translateY(0)';
+            }, 200);
+        }
+    });
+    
+    // Registrar Service Worker para PWA
+    if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+            navigator.serviceWorker.register('/sw.js')
+                .then(registration => {
+                    console.log('✅ Service Worker registrado com sucesso:', registration.scope);
+                })
+                .catch(error => {
+                    console.log('❌ Falha ao registrar Service Worker:', error);
+                });
+        });
+    }
+</script>
+</body>
+</html>

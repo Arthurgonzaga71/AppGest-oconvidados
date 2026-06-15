@@ -1,0 +1,64 @@
+{
+  "name": "60 Anos - João Gonzaga Neto",
+  "short_name": "60 Anos",
+  "description": "Sistema de confirmação de presença para o aniversário de 60 anos",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#fafaeb",
+  "theme_color": "#001f3f",
+  "orientation": "portrait",
+  "scope": "/",
+  "lang": "pt-BR",
+  "categories": ["events", "productivity", "lifestyle"],
+  "icons": [
+    {
+      "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDeZ-d4Mh0QrzbpWxvh0Alsf8z4u6uCIa5m4tOAWap3btJoL-WOt3pibGWQallFw2AooWooWV7MlaprEZllP0U6ZShfyylaYjHd6Y8JKP4vTbjTXryxF06triAhcfz2kmDa9NhVYlorMEUBHSQ1ffVOiR5040CmiEgua1HbKh6f6_Q1SZMNXSA0CoBJbjbLACcSUby2kXyb7Q7o5R0uNce5JwF9ZNHznmOROeARMxbLVIN_7PBEZNgJd3ojC_1DN-MhQRGLMIIzeQ",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDeZ-d4Mh0QrzbpWxvh0Alsf8z4u6uCIa5m4tOAWap3btJoL-WOt3pibGWQallFw2AooWooWV7MlaprEZllP0U6ZShfyylaYjHd6Y8JKP4vTbjTXryxF06triAhcfz2kmDa9NhVYlorMEUBHSQ1ffVOiR5040CmiEgua1HbKh6f6_Q1SZMNXSA0CoBJbjbLACcSUby2kXyb7Q7o5R0uNce5JwF9ZNHznmOROeARMxbLVIN_7PBEZNgJd3ojC_1DN-MhQRGLMIIzeQ",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuA6v4pG-Cd8Houu9aNUxNJUsDV8K6yMiYAeUH2MK7eJyYryf8PaWJEedsN6HfW3oaoS1H8yXauZxYTcLP78sKMv6C7B38sJ_9qoElN1qxckEa0D3ZBjMfgQcGFK_ANJUqXvzbxO1tZ3M09EfSGX4zcN_NKtj5OJj7Iwk_o8KNIBO_egyGMLySP9mkSPYQLLOt5zPMS9mdKmqfJKlglfgjf95xG92ljx-rNgHpHpJUecdvUfcNo5FpZDEVyrWAgJb6CIC7GPD1o3FA",
+      "sizes": "1080x1920",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "Tela de confirmação"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Confirmar Presença",
+      "short_name": "Confirmar",
+      "description": "Faça sua confirmação de presença",
+      "url": "/index.html#rsvp",
+      "icons": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDeZ-d4Mh0QrzbpWxvh0Alsf8z4u6uCIa5m4tOAWap3btJoL-WOt3pibGWQallFw2AooWooWV7MlaprEZllP0U6ZShfyylaYjHd6Y8JKP4vTbjTXryxF06triAhcfz2kmDa9NhVYlorMEUBHSQ1ffVOiR5040CmiEgua1HbKh6f6_Q1SZMNXSA0CoBJbjbLACcSUby2kXyb7Q7o5R0uNce5JwF9ZNHznmOROeARMxbLVIN_7PBEZNgJd3ojC_1DN-MhQRGLMIIzeQ",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Lista de Convidados",
+      "short_name": "Lista",
+      "description": "Veja todos os convidados",
+      "url": "/lista.html"
+    },
+    {
+      "name": "Dashboard Admin",
+      "short_name": "Admin",
+      "description": "Painel administrativo",
+      "url": "/login.html"
+    }
+  ],
+  "prefer_related_applications": false,
+  "display_override": ["window-controls-overlay", "standalone"]
+}
